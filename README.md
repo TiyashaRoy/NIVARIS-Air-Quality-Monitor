@@ -1,8 +1,6 @@
 # 🌍 NIVAIRIS
 ### Next-Generation Intelligent Air Quality & Risk Intelligence System
-DEMO LINK :
 
-https://dwindling-craftsman-gyration.ngrok-free.dev/
 
 An interactive air-quality monitoring and analytics platform built using Python and Streamlit.
 
